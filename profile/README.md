@@ -27,6 +27,8 @@ All UESTCers are welcome to apply for joining the org. If you are interested in 
 
 Join our [Gitter Channel](https://gitter.im/uestc-community/community) to get connected with each other.
 
+X: https://x.com/uestc1956
+
 </main>
 
 <main style="width: 30%">
